@@ -1,7 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
 }
 
 /* Topo: coloca as 3 áreas lado a lado */
@@ -16,14 +19,15 @@
     flex: 1;
     display: flex;
     align-items: center;
-    font-size: 20px;
+    font-size: 18px;
     cursor: pointer;
+    margin-top: -12px;
 }
 
 .image--left {
     width: 100%;
-    max-width: 100px;
-    margin-left: 20px;
+    max-width: 90px;
+    margin-left: 25px;
     cursor: pointer;
 }
 
@@ -45,7 +49,7 @@
     margin-top: 12px;
     margin-left: -32px;
     font-size: 18px;
-    color: rgba(0, 0, 0, 0.397);
+    color: #7B7B7B;
     cursor: pointer;
 }
 
@@ -60,11 +64,14 @@
 
 .button--search {
     padding: 10px 28px;
-    background-color: rgba(185, 185, 194, 0.178);
+    background-color: rgba(213, 213, 217, 0.157);
     border: 1px solid rgba(0, 0, 0, 0.177);
     border-radius: 0px 30px 30px 0px;
     cursor: pointer;
     font-size: 16px;
+}
+.button--search:hover {
+    background-color: #F0F0F0;
 }
 
 .michophone--center {
@@ -80,12 +87,16 @@
     font-size: 22px;
     cursor: pointer;
 }
+.michophone--center:hover {
+    background-color: #C2C2C2;
+}
 
 /* Topo Right */
 .topo--right {
     flex: 1;
     display: flex;
     justify-content: flex-end;
+    margin-top: -12px;
 }
 
 .criar--button {
@@ -94,10 +105,13 @@
     display: flex;
     align-items: center;
     font-size: 18px;
-    background-color: rgba(185, 185, 194, 0.178);
+    background-color: #F2F2F2;
     padding: 10px 16px;
     border-radius: 30px;
     cursor: pointer;
+}
+.criar--button:hover {
+    background-color: #E5E5E5;
 }
 
 .criar--text {
@@ -106,25 +120,38 @@
     font-weight: 550;
     font-family: 'Roboto', sans-serif;
     font-size: 14px;
-    color: rgba(0, 0, 0, 0.697);
+    color: #0F0F0F;
     cursor: pointer;    
 }
 
 .bell--topo {
+    width: 100%;
+    max-width: fit-content;
     display: flex;
     align-items: center;
+    background-color: white;
     font-size: 24px;
+    padding: 6px;
+    border-radius: 50%;
     margin-left: 20px;
     cursor: pointer;
+}
+.bell--topo:hover {
+    background-color: #C2C2C2;
+}
+
+.icone--bell{
+    font-size: 22px;
 }
 
 .perfil--image {
     width: 100%;
-    max-width: 36px;
+    max-width: 32px;
     display: flex;
     justify-content: right;
     border-radius: 50%;
     margin-left: 20px;
+    margin-top: 4px;
     cursor: pointer;
 }
 
@@ -134,13 +161,14 @@
     width: 100%;
     max-width: 250px;
     padding-left: 12px;
+    margin-top: -8px;
 }
 
-.inico--lateral {
+.inicio--lateral--active {
    box-sizing: border-box;
 }
 
-.button--inicio{
+.button--inicio--active {
     width: 100%;
     max-width: 210px;
     display: flex;
@@ -150,40 +178,140 @@
     font-size: 14px;
     font-weight: 550;
     border-radius: 10px;
-    border: none
+    border: none;
+    cursor: pointer;
 
 }
+.button--inicio--active:hover {
+    background-color: #ebe7e7;
+}
 
-.house--button {
+.house--button--active {
     font-size: 22px;
     padding-right: 16px;
+    cursor: pointer;
 }
 
 .shorts--lateral {
    box-sizing: border-box;
+   cursor: pointer;
 }
+
 
 .button--shorts {
     width: 100%;
+    max-width: 210px;
     display: flex;
     align-items: center;
     padding: 8px 16px;
     box-sizing: border-box;
     font-size: 14px;
-    font-weight: 550;
+    font-weight: 400;
     border-radius: 12px;
     border: none;
     background-color: white;
+    cursor: pointer;
+}
+.button--shorts:hover {
+    background-color: #F2F2F2;
 }
 
 .shorts--button {
     font-size: 22px;
     padding-right: 16px;
+    cursor: pointer;
 }
 
 .divisoria--lateral {
     width: 100%;
     max-width: 300px;
     margin-top: 10px;
-    margin-left: -18px
+    margin-left: -18px;
+    height: 1px;
+    background-color: rgb(205, 205, 205);
+}
+
+.incricao--lateral, .voce--lateral {
+    background-color: white;
+} 
+
+.button--inscricao, .button--voce{
+    width: 100%;
+    max-width: 210px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px 12px 12px;
+    margin-top: 12px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 12px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+
+}
+.button--inscricao:hover, .button--voce:hover {
+    background-color: #F2F2F2;
+}
+
+.canal1--lateral, .canal2--lateral,.canal3--lateral, .canal4--lateral,.canal5--lateral,.canal6--lateral,.canal7--lateral, .user--lateral, .historico--lateral, .playlists--lateral, .tarde--lateral, .like--lateral,.videos--lateral, .download--lateral{
+    width: 100%;
+    max-width: 208px;
+    display: flex;
+    padding: 10px 20px 8px 10px;
+    margin-left: 2px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 12px;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+}
+.canal1--imagem, .canal2--imagem,.canal3--imagem,.canal4--imagem,.canal5--imagem,.canal6--imagem,.canal7--imagem{
+    width: 100%;
+    max-width: 25px;
+    border-radius: 50%;
+    margin-right: 20px;
+
+
+}
+.canal1--lateral:hover, .canal2--lateral:hover,.canal3--lateral:hover,.canal4--lateral:hover,.canal5--lateral:hover,.canal6--lateral:hover,.canal7--lateral:hover, .user--lateral:hover, .historico--lateral:hover, .playlists--lateral:hover, .tarde--lateral:hover, .like--lateral:hover, .videos--lateral:hover, .download--lateral:hover {
+    background-color: #F2F2F2;
+}
+
+.button--mostrar {
+    width: 100%;
+    max-width: 210px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px 12px 12px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 12px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
+.button--mostrar:hover {
+    background-color: #F2F2F2;
+}
+
+.seta-baixo--lateral{
+    width: 100%;
+    max-width: 25px;
+    border-radius: 50%;
+    margin-right: 20px;
+    font-weight: 500;
+    align-items: center;
+}
+
+.user--icone, .historico--icone, .playlists--icone, .tarde--icone, .like--icone, .videos--icone, .download--icone{
+    width: 100%;
+    max-width: 25px;
+    border-radius: 50%;
+    margin-right: 20px;
+    font-size: 22px;
 }
