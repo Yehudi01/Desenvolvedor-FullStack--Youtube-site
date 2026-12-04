@@ -155,6 +155,16 @@
     cursor: pointer;
 }
 
+main {
+    display: flex;
+}
+
+aside {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+
 /* Lateral Menu */
 
 .div--lateral{
@@ -182,6 +192,7 @@
     cursor: pointer;
 
 }
+
 .button--inicio--active:hover {
     background-color: #ebe7e7;
 }
@@ -196,7 +207,6 @@
    box-sizing: border-box;
    cursor: pointer;
 }
-
 
 .button--shorts {
     width: 100%;
@@ -274,9 +284,8 @@
     max-width: 25px;
     border-radius: 50%;
     margin-right: 20px;
-
-
 }
+
 .canal1--lateral:hover, .canal2--lateral:hover,.canal3--lateral:hover,.canal4--lateral:hover,.canal5--lateral:hover,.canal6--lateral:hover,.canal7--lateral:hover, .user--lateral:hover, .historico--lateral:hover, .playlists--lateral:hover, .tarde--lateral:hover, .like--lateral:hover, .videos--lateral:hover, .download--lateral:hover {
     background-color: #F2F2F2;
 }
@@ -295,11 +304,12 @@
     border: none;
     cursor: pointer;
 }
+
 .button--mostrar:hover {
     background-color: #F2F2F2;
 }
 
-.seta-baixo--lateral{
+.seta-baixo--lateral {
     width: 100%;
     max-width: 25px;
     border-radius: 50%;
@@ -308,10 +318,22 @@
     align-items: center;
 }
 
-.user--icone, .historico--icone, .playlists--icone, .tarde--icone, .like--icone, .videos--icone, .download--icone{
+.user--icone, .historico--icone, .playlists--icone, .tarde--icone, .like--icone, .videos--icone, .download--icone {
     width: 100%;
     max-width: 25px;
     border-radius: 50%;
     margin-right: 20px;
     font-size: 22px;
+}
+
+/* Meio do Site */
+
+.meio {
+    flex: 1;
+    min-width: 0;
+}
+
+.opcoes--itens {
+    display: flex;
+    margin-left: 50px;
 }
